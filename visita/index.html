@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Agende sua visita técnica gratuita — Echo Jardinagem</title>
-<meta name="description" content="Gestão de áreas verdes para condomínios em Guarapuava. Agende uma visita técnica gratuita de 30 minutos.">
+<meta name="description" content="Gestão de áreas verdes para condomínios, empresas e residências em Guarapuava. Agende uma visita técnica gratuita de 30 minutos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -223,8 +223,8 @@
       <div class="mark">echo</div>
       <div class="word">echo<small>JARDINAGEM</small></div>
     </div>
-    <div class="kicker">Condomínios · Guarapuava</div>
-    <h1>A área verde do seu condomínio, <em>sem você precisar pensar nela.</em></h1>
+    <div class="kicker">Condomínios · Empresas · Casas</div>
+    <h1>A área verde do seu espaço, <em>sem você precisar pensar nela.</em></h1>
     <p>A Echo assume a gestão completa: planejamento, equipe e execução são responsabilidade nossa — e você acompanha tudo pelo nosso portal.</p>
     <a class="hero-cta" href="#agendar">Agendar visita técnica gratuita</a>
     <div class="hero-note">30 minutos · sem compromisso · resposta no mesmo dia</div>
@@ -248,7 +248,7 @@
     <div class="pains">
       <div class="pain"><b>✕</b> Jardineiro que falta</div>
       <div class="pain"><b>✕</b> Serviço pela metade</div>
-      <div class="pain"><b>✕</b> Morador reclamando com o síndico</div>
+      <div class="pain"><b>✕</b> Reclamação de quem usa o espaço</div>
     </div>
     <div class="turn">A Echo resolve na raiz: <em>nós assumimos a gestão da área verde.</em> Contratação de equipe, calendário de manutenção, execução e prestação de contas deixam de ser responsabilidade sua.</div>
   </div>
@@ -258,7 +258,7 @@
 <section class="portal">
   <div class="wrap">
     <h2>Você vê tudo. Sem cobrar ninguém.</h2>
-    <p class="lead">Cada visita gera um registro no nosso Portal dos Condomínios — com checklist e fotos do resultado:</p>
+    <p class="lead">Cada visita gera um registro no nosso portal, com checklist e fotos do resultado:</p>
     <div class="pcard">
       <div class="phead">
         <div class="pid">Visita concluída</div>
@@ -274,7 +274,7 @@
         <div class="ph after">depois</div>
       </div>
     </div>
-    <div class="note">Moradores registram solicitações direto no portal — sem passar pelo síndico.</div>
+    <div class="note">Quem usa o espaço registra solicitações direto no portal, sem precisar te procurar.</div>
   </div>
 </section>
 
@@ -284,7 +284,7 @@
     <h2>Simples assim</h2>
     <p class="lead">Do primeiro contato ao jardim em ordem:</p>
     <div class="steps">
-      <div class="step"><b>1</b><div><strong>Visita técnica gratuita</strong><span>Conhecemos a área do condomínio — 30 minutos, sem compromisso.</span></div></div>
+      <div class="step"><b>1</b><div><strong>Visita técnica gratuita</strong><span>Conhecemos a sua área verde em 30 minutos, sem compromisso.</span></div></div>
       <div class="step"><b>2</b><div><strong>Proposta sob medida</strong><span>Valor mensal fixo, com tudo incluso. Sem surpresa.</span></div></div>
       <div class="step"><b>3</b><div><strong>A Echo assume</strong><span>Equipe em campo e portal ativo em poucos dias.</span></div></div>
     </div>
@@ -302,16 +302,16 @@
         <input type="text" id="nome" placeholder="Ex.: João" autocomplete="name">
       </div>
       <div class="field">
-        <label for="condominio">Nome do condomínio</label>
-        <input type="text" id="condominio" placeholder="Ex.: Residencial Primavera">
+        <label>Para onde é a visita?</label>
+        <div class="chips" id="papel">
+          <div class="chip" data-v="Condomínio">Condomínio</div>
+          <div class="chip" data-v="Empresa ou comércio">Empresa</div>
+          <div class="chip" data-v="Casa">Casa</div>
+        </div>
       </div>
       <div class="field">
-        <label>Você é...</label>
-        <div class="chips" id="papel">
-          <div class="chip" data-v="Síndico(a)">Síndico(a)</div>
-          <div class="chip" data-v="Morador(a)">Morador(a)</div>
-          <div class="chip" data-v="Administradora">Administradora</div>
-        </div>
+        <label for="condominio">Nome do local ou bairro</label>
+        <input type="text" id="condominio" placeholder="Ex.: Residencial Primavera">
       </div>
       <div class="field">
         <label>Melhor período para a visita</label>
@@ -333,7 +333,7 @@
 <footer>
   <div class="wrap">
     <div class="fbrand">echo · JARDINAGEM</div>
-    <div>Gestão de áreas verdes para condomínios</div>
+    <div>Gestão de áreas verdes para condomínios, empresas e residências</div>
     <div style="margin-top:8px;">Guarapuava, PR · <a href="https://wa.me/5542988408840">(42) 98840-8840</a></div>
     <div style="margin-top:4px;"><a href="https://echojardinagem.com.br">echojardinagem.com.br</a></div>
   </div>
@@ -369,8 +369,8 @@
 
     var linhas = ['Olá! Vim pelo Instagram e quero agendar uma *visita técnica gratuita*.'];
     if(nome) linhas.push('Nome: ' + nome);
-    if(cond) linhas.push('Condomínio: ' + cond);
-    if(papel) linhas.push('Sou: ' + papel);
+    if(cond) linhas.push('Local: ' + cond);
+    if(papel) linhas.push('Tipo: ' + papel);
     if(periodo) linhas.push('Melhor período: ' + periodo);
 
     var msg = encodeURIComponent(linhas.join('\n'));
